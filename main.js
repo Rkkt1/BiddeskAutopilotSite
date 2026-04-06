@@ -8,7 +8,7 @@ app.innerHTML = `
         <a href="#services">Services</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
-        <a href="#contact" class="btn btn-sm">Book a call</a>
+        <a href="/contact" class="btn btn-sm">Start the conversation</a>
       </div>
     </nav>
 
@@ -17,8 +17,8 @@ app.innerHTML = `
       <h1>Find better bid opportunities. Respond faster. Keep approval in the loop.</h1>
       <p class="lede">Biddesk Autopilot helps contractors monitor public-sector opportunities, qualify fit, extract requirements, and prepare proposal-ready draft materials without turning every bid into a fire drill.</p>
       <div class="cta-row">
-        <a class="btn" href="#contact">Request a demo</a>
-        <a class="btn btn-secondary" href="#how">See the workflow</a>
+        <a class="btn" href="mailto:contact@biddeskautopilot.com?subject=Biddesk%20Autopilot%20Demo%20Request">Email for a demo</a>
+        <a class="btn btn-secondary" href="/contact">Tell us your workflow</a>
       </div>
       <ul class="hero-points">
         <li>Bid discovery across priority portals</li>
@@ -44,6 +44,11 @@ app.innerHTML = `
         <article class="card">
           <h3>Proposal support</h3>
           <p>Turn raw bid packages into summaries, compliance matrices, missing-item lists, and draft narrative structure.</p>
+        </article>
+        <article class="card card-cta">
+          <h3>Ready to compare your current process?</h3>
+          <p>Email a short description of your trade, target agencies, and where your bid process slows down.</p>
+          <p><a class="btn btn-sm" href="mailto:contact@biddeskautopilot.com?subject=Biddesk%20Autopilot%20Inquiry">Contact Biddesk</a></p>
         </article>
       </div>
     </section>
@@ -112,13 +117,27 @@ app.innerHTML = `
         <div>
           <p class="section-label">Contact</p>
           <h2>Want to see the workflow?</h2>
-          <p>Start with a quick intro call. We can review your trade focus, target agencies, and where bid response time is getting lost today.</p>
+          <p>Start with a quick intro. We can review your trade focus, target agencies, and where bid response time is getting lost today.</p>
         </div>
         <div class="contact-actions">
-          <a class="btn" href="mailto:hello@biddeskautopilot.com">hello@biddeskautopilot.com</a>
-          <p class="contact-note">Replace this email with your real inbox before launch.</p>
+          <a class="btn" href="mailto:contact@biddeskautopilot.com?subject=Biddesk%20Autopilot%20Inquiry">contact@biddeskautopilot.com</a>
+          <p class="contact-note">Or visit the contact page to see the best information to include.</p>
         </div>
       </div>
     </section>
   </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div>
+        <strong>Biddesk Autopilot</strong>
+        <p class="footer-copy">Procurement support for contractors who need a faster path from opportunity discovery to review-ready draft materials.</p>
+      </div>
+      <div class="footer-links">
+        <a href="/contact">Contact</a>
+        <a href="/privacy">Privacy</a>
+        <a href="/terms">Terms</a>
+      </div>
+    </div>
+  </footer>
 `;

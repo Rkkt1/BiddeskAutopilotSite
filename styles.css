@@ -84,7 +84,7 @@ h2 {
 .section { padding: 4.5rem 0; }
 .section-alt { background: rgba(255,255,255,0.03); border-top: 1px solid rgba(255,255,255,0.06); border-bottom: 1px solid rgba(255,255,255,0.06); }
 .grid { display: grid; gap: 1rem; }
-.cards-3 { grid-template-columns: repeat(3, minmax(0, 1fr)); }
+.cards-3 { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 .cards-2 { grid-template-columns: repeat(2, minmax(0, 1fr)); }
 .card {
   background: linear-gradient(180deg, rgba(255,255,255,0.05), rgba(255,255,255,0.03));
@@ -132,8 +132,36 @@ summary { cursor: pointer; font-weight: 600; }
   padding: 1.5rem;
 }
 .contact-note { font-size: 0.9rem; }
+.site-footer {
+  border-top: 1px solid rgba(255,255,255,0.08);
+  padding: 1.5rem 0 2.5rem;
+}
+.footer-inner {
+  display: flex;
+  justify-content: space-between;
+  gap: 1.5rem;
+  align-items: flex-start;
+}
+.footer-copy {
+  color: var(--muted);
+  max-width: 38rem;
+  margin-top: 0.6rem;
+}
+.footer-links {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+.legal-page {
+  max-width: 880px;
+}
+.legal-page ul {
+  color: var(--muted);
+  line-height: 1.6;
+}
 
 @media (max-width: 860px) {
   .cards-3, .cards-2, .faq-wrap, .contact-box { grid-template-columns: 1fr; }
   .nav { align-items: flex-start; flex-direction: column; }
+  .footer-inner { flex-direction: column; }
 }
