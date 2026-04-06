@@ -8,7 +8,7 @@ app.innerHTML = `
         <a href="#services">Services</a>
         <a href="#how">How it works</a>
         <a href="#faq">FAQ</a>
-        <a href="/contact" class="btn btn-sm">Start the conversation</a>
+        <a href="/contact/" class="btn btn-sm">Start the conversation</a>
       </div>
     </nav>
 
@@ -18,7 +18,7 @@ app.innerHTML = `
       <p class="lede">Biddesk Autopilot helps contractors monitor public-sector opportunities, qualify fit, extract requirements, and prepare proposal-ready draft materials without turning every bid into a fire drill.</p>
       <div class="cta-row">
         <a class="btn" href="mailto:contact@biddeskautopilot.com?subject=Biddesk%20Autopilot%20Demo%20Request">Email for a demo</a>
-        <a class="btn btn-secondary" href="/contact">Tell us your workflow</a>
+        <a class="btn btn-secondary" href="/contact/">Tell us your workflow</a>
       </div>
       <ul class="hero-points">
         <li>Bid discovery across priority portals</li>
@@ -134,9 +134,9 @@ app.innerHTML = `
         <p class="footer-copy">Procurement support for contractors who need a faster path from opportunity discovery to review-ready draft materials.</p>
       </div>
       <div class="footer-links">
-        <a href="/contact">Contact</a>
-        <a href="/privacy">Privacy</a>
-        <a href="/terms">Terms</a>
+        <a href="/contact/">Contact</a>
+        <a href="/privacy/">Privacy</a>
+        <a href="/terms/">Terms</a>
       </div>
     </div>
   </footer>
